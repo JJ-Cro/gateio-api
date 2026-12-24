@@ -6584,6 +6584,7 @@ export class RestClient extends BaseRestClient {
    *
    * @param params Quote parameters
    * @returns Promise with quote details
+   * @deprecated Removed by Gate API v4.106.198 (2026-12-24): POST /alpha/quote no longer exists, so this call fails against the live API. getAlphaOrders() and getAlphaOrder() remain available.
    */
   createAlphaQuote(params: CreateAlphaQuoteReq): Promise<CreateAlphaQuoteResp> {
     return this.postPrivate('/alpha/quote', { body: params });
@@ -6596,6 +6597,7 @@ export class RestClient extends BaseRestClient {
    *
    * @param params Order parameters including quote_id
    * @returns Promise with order details
+   * @deprecated Removed by Gate API v4.106.198 (2026-12-24): POST /alpha/orders no longer exists, so this call fails against the live API. getAlphaOrders() and getAlphaOrder() remain available.
    */
   createAlphaOrder(params: CreateAlphaOrderReq): Promise<CreateAlphaOrderResp> {
     return this.postPrivate('/alpha/orders', { body: params });
