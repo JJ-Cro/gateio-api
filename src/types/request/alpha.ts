@@ -10,6 +10,7 @@ export interface GetAlphaAccountBookReq {
   limit?: number; // Maximum 100 items per page
 }
 
+/** @deprecated Removed by Gate API v4.106.198 (2026-12-24) together with POST /alpha/quote. */
 export interface CreateAlphaQuoteReq {
   currency: string; // Trading symbol
   side: 'buy' | 'sell'; // Buy or sell orders
@@ -18,6 +19,7 @@ export interface CreateAlphaQuoteReq {
   slippage?: string; // Slippage tolerance (10 means 10% tolerance) - required when gas_mode is custom
 }
 
+/** @deprecated Removed by Gate API v4.106.198 (2026-12-24) together with POST /alpha/orders. */
 export interface CreateAlphaOrderReq {
   currency: string; // Trading symbol
   side: 'buy' | 'sell'; // Buy or sell orders

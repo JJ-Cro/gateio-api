@@ -19,6 +19,7 @@ export interface AlphaAccountBook {
   balance: string; // Balance after change
 }
 
+/** @deprecated Removed by Gate API v4.106.198 (2026-12-24) together with POST /alpha/quote. */
 export interface CreateAlphaQuoteResp {
   quote_id: string; // Quote ID for order placement, valid for 1 minute
   min_amount: string; // Minimum order size
@@ -32,6 +33,7 @@ export interface CreateAlphaQuoteResp {
   error_type: number; // Failure Type (0: Success, 1: Exceeds maximum value, 2: Below minimum value)
 }
 
+/** @deprecated Removed by Gate API v4.106.198 (2026-12-24) together with POST /alpha/orders. */
 export interface CreateAlphaOrderResp {
   order_id: string; // Order ID
   status: number; // Order Status (0: All, 1: Processing, 2: Successful, 3: Failed, 4: Cancelled, 5: Buy order placed but transfer not completed, 6: Order cancelled but transfer not completed)
