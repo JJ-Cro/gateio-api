@@ -470,67 +470,67 @@ This table includes all endpoints from the official Exchange API docs and corres
 | [getCrossExMarketFundingInfo()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6544) |  | GET | `/crossex/market/funding_info` |
 | [getAlphaAccounts()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6562) | :closed_lock_with_key:  | GET | `/alpha/accounts` |
 | [getAlphaAccountBook()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6574) | :closed_lock_with_key:  | GET | `/alpha/account_book` |
-| [createAlphaQuote()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6588) | :closed_lock_with_key:  | POST | `/alpha/quote` |
-| [createAlphaOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6600) | :closed_lock_with_key:  | POST | `/alpha/orders` |
-| [getAlphaOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6612) | :closed_lock_with_key:  | GET | `/alpha/orders` |
-| [getAlphaOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6624) | :closed_lock_with_key:  | GET | `/alpha/order` |
-| [getAlphaCurrencies()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6636) |  | GET | `/alpha/currencies` |
-| [getAlphaTickers()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6648) |  | GET | `/alpha/tickers` |
-| [getTradFiMT5Account()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6654) | :closed_lock_with_key:  | GET | `/tradfi/users/mt5-account` |
-| [getTradFiSymbolCategories()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6658) |  | GET | `/tradfi/symbols/categories` |
-| [getTradFiSymbols()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6664) |  | GET | `/tradfi/symbols` |
-| [getTradFiSymbolCommissions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6676) | :closed_lock_with_key:  | GET | `/tradfi/symbols/commissions` |
-| [getTradFiSymbolDetail()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6682) | :closed_lock_with_key:  | GET | `/tradfi/symbols/detail` |
-| [getTradFiKlines()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6697) |  | GET | `/tradfi/symbols/{symbol}/klines` |
-| [getTradFiTicker()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6704) |  | GET | `/tradfi/symbols/{symbol}/tickers` |
-| [createTradFiUser()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6708) | :closed_lock_with_key:  | POST | `/tradfi/users` |
-| [getTradFiAssets()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6712) | :closed_lock_with_key:  | GET | `/tradfi/users/assets` |
-| [createTradFiTransaction()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6716) | :closed_lock_with_key:  | POST | `/tradfi/transactions` |
-| [getTradFiTransactions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6722) | :closed_lock_with_key:  | GET | `/tradfi/transactions` |
-| [createTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6728) | :closed_lock_with_key:  | POST | `/tradfi/orders` |
-| [getTradFiOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6734) | :closed_lock_with_key:  | GET | `/tradfi/orders` |
-| [modifyTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6738) | :closed_lock_with_key:  | PUT | `/tradfi/orders/{orderId}` |
-| [cancelTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6745) | :closed_lock_with_key:  | DELETE | `/tradfi/orders/{orderId}` |
-| [getTradFiOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6749) | :closed_lock_with_key:  | GET | `/tradfi/orders/history` |
-| [getTradFiPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6755) | :closed_lock_with_key:  | GET | `/tradfi/positions` |
-| [modifyTradFiPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6761) | :closed_lock_with_key:  | PUT | `/tradfi/positions/{positionId}` |
-| [closeTradFiPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6770) | :closed_lock_with_key:  | POST | `/tradfi/positions/{positionId}/close` |
-| [getTradFiPositionHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6779) | :closed_lock_with_key:  | GET | `/tradfi/positions/history` |
-| [getTradFiOrderLog()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6788) | :closed_lock_with_key:  | GET | `/tradfi/orders/log/{log_id}` |
-| [getStockUserAssets()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6802) | :closed_lock_with_key:  | GET | `/stock/users/assets` |
-| [setStockMarginFeature()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6814) | :closed_lock_with_key:  | PUT | `/stock/users/margin-feature` |
-| [getStockBalanceRecords()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6826) | :closed_lock_with_key:  | GET | `/stock/users/balance-records` |
-| [getStockSymbols()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6838) |  | GET | `/stock/symbols` |
-| [getStockSymbolDetail()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6850) | :closed_lock_with_key:  | GET | `/stock/symbols/detail` |
-| [getStockOrderBook()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6862) |  | GET | `/stock/market/{symbol}/orderbook` |
-| [getStockOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6872) | :closed_lock_with_key:  | GET | `/stock/orders` |
-| [createStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6886) | :closed_lock_with_key:  | POST | `/stock/orders` |
-| [cancelAllStockOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6897) | :closed_lock_with_key:  | DELETE | `/stock/orders` |
-| [getStockOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6907) | :closed_lock_with_key:  | GET | `/stock/orders/history` |
-| [getStockOrderDeals()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6919) | :closed_lock_with_key:  | GET | `/stock/orders/deals` |
-| [updateStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6932) | :closed_lock_with_key:  | PUT | `/stock/orders/{orderId}` |
-| [cancelStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6945) | :closed_lock_with_key:  | DELETE | `/stock/orders/{orderId}` |
-| [getStockPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6957) | :closed_lock_with_key:  | GET | `/stock/positions` |
-| [closeStockPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6969) | :closed_lock_with_key:  | POST | `/stock/positions/close` |
-| [getStockTransactions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6981) | :closed_lock_with_key:  | GET | `/stock/transactions` |
-| [createStockTransaction()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6995) | :closed_lock_with_key:  | POST | `/stock/transactions` |
-| [getStockExchanges()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7006) |  | GET | `/stock/exchanges` |
-| [getStockFeeRate()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7017) |  | GET | `/stock/fee-rate` |
-| [getStockOptionFeeRate()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7030) |  | GET | `/stock_options/fee-rate` |
-| [getStockOptionUnderlyings()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7042) |  | GET | `/stock_options/underlyings` |
-| [getStockOptionContracts()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7058) |  | GET | `/stock_options/contracts` |
-| [getStockOptionExpirations()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7074) |  | GET | `/stock_options/market/expirations` |
-| [getStockOptionChain()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7088) |  | GET | `/stock_options/market/chain` |
-| [getStockOptionOrderBook()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7102) |  | GET | `/stock_options/market/{symbol}/orderbook` |
-| [getStockOptionPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7116) | :closed_lock_with_key:  | GET | `/stock_options/positions` |
-| [closeStockOptionPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7130) | :closed_lock_with_key:  | POST | `/stock_options/positions/close` |
-| [getStockOptionOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7144) | :closed_lock_with_key:  | GET | `/stock_options/orders` |
-| [createStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7158) | :closed_lock_with_key:  | POST | `/stock_options/orders` |
-| [cancelAllStockOptionOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7172) | :closed_lock_with_key:  | DELETE | `/stock_options/orders` |
-| [getStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7186) | :closed_lock_with_key:  | GET | `/stock_options/orders/{orderId}` |
-| [updateStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7201) | :closed_lock_with_key:  | PUT | `/stock_options/orders/{orderId}` |
-| [cancelStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7218) | :closed_lock_with_key:  | DELETE | `/stock_options/orders/{orderId}` |
-| [getStockOptionOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7232) | :closed_lock_with_key:  | GET | `/stock_options/orders/history` |
+| [createAlphaQuote()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6589) | :closed_lock_with_key:  | POST | `/alpha/quote` |
+| [createAlphaOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6602) | :closed_lock_with_key:  | POST | `/alpha/orders` |
+| [getAlphaOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6614) | :closed_lock_with_key:  | GET | `/alpha/orders` |
+| [getAlphaOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6626) | :closed_lock_with_key:  | GET | `/alpha/order` |
+| [getAlphaCurrencies()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6638) |  | GET | `/alpha/currencies` |
+| [getAlphaTickers()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6650) |  | GET | `/alpha/tickers` |
+| [getTradFiMT5Account()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6656) | :closed_lock_with_key:  | GET | `/tradfi/users/mt5-account` |
+| [getTradFiSymbolCategories()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6660) |  | GET | `/tradfi/symbols/categories` |
+| [getTradFiSymbols()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6666) |  | GET | `/tradfi/symbols` |
+| [getTradFiSymbolCommissions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6678) | :closed_lock_with_key:  | GET | `/tradfi/symbols/commissions` |
+| [getTradFiSymbolDetail()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6684) | :closed_lock_with_key:  | GET | `/tradfi/symbols/detail` |
+| [getTradFiKlines()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6699) |  | GET | `/tradfi/symbols/{symbol}/klines` |
+| [getTradFiTicker()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6706) |  | GET | `/tradfi/symbols/{symbol}/tickers` |
+| [createTradFiUser()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6710) | :closed_lock_with_key:  | POST | `/tradfi/users` |
+| [getTradFiAssets()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6714) | :closed_lock_with_key:  | GET | `/tradfi/users/assets` |
+| [createTradFiTransaction()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6718) | :closed_lock_with_key:  | POST | `/tradfi/transactions` |
+| [getTradFiTransactions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6724) | :closed_lock_with_key:  | GET | `/tradfi/transactions` |
+| [createTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6730) | :closed_lock_with_key:  | POST | `/tradfi/orders` |
+| [getTradFiOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6736) | :closed_lock_with_key:  | GET | `/tradfi/orders` |
+| [modifyTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6740) | :closed_lock_with_key:  | PUT | `/tradfi/orders/{orderId}` |
+| [cancelTradFiOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6747) | :closed_lock_with_key:  | DELETE | `/tradfi/orders/{orderId}` |
+| [getTradFiOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6751) | :closed_lock_with_key:  | GET | `/tradfi/orders/history` |
+| [getTradFiPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6757) | :closed_lock_with_key:  | GET | `/tradfi/positions` |
+| [modifyTradFiPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6763) | :closed_lock_with_key:  | PUT | `/tradfi/positions/{positionId}` |
+| [closeTradFiPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6772) | :closed_lock_with_key:  | POST | `/tradfi/positions/{positionId}/close` |
+| [getTradFiPositionHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6781) | :closed_lock_with_key:  | GET | `/tradfi/positions/history` |
+| [getTradFiOrderLog()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6790) | :closed_lock_with_key:  | GET | `/tradfi/orders/log/{log_id}` |
+| [getStockUserAssets()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6804) | :closed_lock_with_key:  | GET | `/stock/users/assets` |
+| [setStockMarginFeature()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6816) | :closed_lock_with_key:  | PUT | `/stock/users/margin-feature` |
+| [getStockBalanceRecords()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6828) | :closed_lock_with_key:  | GET | `/stock/users/balance-records` |
+| [getStockSymbols()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6840) |  | GET | `/stock/symbols` |
+| [getStockSymbolDetail()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6852) | :closed_lock_with_key:  | GET | `/stock/symbols/detail` |
+| [getStockOrderBook()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6864) |  | GET | `/stock/market/{symbol}/orderbook` |
+| [getStockOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6874) | :closed_lock_with_key:  | GET | `/stock/orders` |
+| [createStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6888) | :closed_lock_with_key:  | POST | `/stock/orders` |
+| [cancelAllStockOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6899) | :closed_lock_with_key:  | DELETE | `/stock/orders` |
+| [getStockOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6909) | :closed_lock_with_key:  | GET | `/stock/orders/history` |
+| [getStockOrderDeals()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6921) | :closed_lock_with_key:  | GET | `/stock/orders/deals` |
+| [updateStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6934) | :closed_lock_with_key:  | PUT | `/stock/orders/{orderId}` |
+| [cancelStockOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6947) | :closed_lock_with_key:  | DELETE | `/stock/orders/{orderId}` |
+| [getStockPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6959) | :closed_lock_with_key:  | GET | `/stock/positions` |
+| [closeStockPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6971) | :closed_lock_with_key:  | POST | `/stock/positions/close` |
+| [getStockTransactions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6983) | :closed_lock_with_key:  | GET | `/stock/transactions` |
+| [createStockTransaction()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L6997) | :closed_lock_with_key:  | POST | `/stock/transactions` |
+| [getStockExchanges()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7008) |  | GET | `/stock/exchanges` |
+| [getStockFeeRate()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7019) |  | GET | `/stock/fee-rate` |
+| [getStockOptionFeeRate()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7032) |  | GET | `/stock_options/fee-rate` |
+| [getStockOptionUnderlyings()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7044) |  | GET | `/stock_options/underlyings` |
+| [getStockOptionContracts()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7060) |  | GET | `/stock_options/contracts` |
+| [getStockOptionExpirations()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7076) |  | GET | `/stock_options/market/expirations` |
+| [getStockOptionChain()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7090) |  | GET | `/stock_options/market/chain` |
+| [getStockOptionOrderBook()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7104) |  | GET | `/stock_options/market/{symbol}/orderbook` |
+| [getStockOptionPositions()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7118) | :closed_lock_with_key:  | GET | `/stock_options/positions` |
+| [closeStockOptionPosition()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7132) | :closed_lock_with_key:  | POST | `/stock_options/positions/close` |
+| [getStockOptionOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7146) | :closed_lock_with_key:  | GET | `/stock_options/orders` |
+| [createStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7160) | :closed_lock_with_key:  | POST | `/stock_options/orders` |
+| [cancelAllStockOptionOrders()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7174) | :closed_lock_with_key:  | DELETE | `/stock_options/orders` |
+| [getStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7188) | :closed_lock_with_key:  | GET | `/stock_options/orders/{orderId}` |
+| [updateStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7203) | :closed_lock_with_key:  | PUT | `/stock_options/orders/{orderId}` |
+| [cancelStockOptionOrder()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7220) | :closed_lock_with_key:  | DELETE | `/stock_options/orders/{orderId}` |
+| [getStockOptionOrderHistory()](https://github.com/sieblyio/gateio-api/blob/master/src/RestClient.ts#L7234) | :closed_lock_with_key:  | GET | `/stock_options/orders/history` |
 
 # WebsocketAPIClient.ts
 
